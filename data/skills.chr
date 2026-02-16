@@ -1,5 +1,4 @@
 acrobatics:1900
-acrobatics:1900
 adrenal surge:0
 adrenaline rush:5000
 advanced martial arts:250000
@@ -12,6 +11,9 @@ ambidextrous attack:5000
 ambush:0
 amras' touch:2700
 anatomy:11500
+ancestral call:7500
+ancestral leap:2000
+ancestral rite:100
 animal lore:6500
 animal summoning:0
 apply makeup:0
@@ -64,6 +66,7 @@ bookkeeping:4000
 bravery:34000
 brawl:34000
 breathless brilliance:1000000
+brutal swiftness:14000
 build body:25000
 ca reo:10000
 cabinetry:2500
@@ -90,8 +93,8 @@ commune:100
 composting:100
 conceal spellcasting:50000
 concentrated swing:16000
-concentration of harmony:45400
 concentration:0
+concentration of harmony:45400
 confounding elegance:550000
 conjure light:3500
 consider:100
@@ -99,12 +102,13 @@ construct roost:800
 contemplate harmony:500
 control summoning:0
 control transfer:0
-convert damage:0
 convert:1200
+convert damage:0
 corpse skinning:100
 create illusion:300
 create pitfall:0
 creative accounting:2000
+crimson charge:7500
 cripple:0
 critical:6000
 cross slash:7000
@@ -114,6 +118,7 @@ damage analysis:520000
 damage awareness:0
 damage direction:110000
 dancing blade:15000
+danger sense:8000
 dark ritual:10000
 deadly torrent:43000
 deadslam:25000
@@ -122,14 +127,15 @@ deceitful blow:3000
 decisive blows:72000
 dedicate spell:2000
 defend:34000
+defiant roar:8000
 demon and devil lore:50000
 demon control:5500
 desecrate corpse:0
 desensitization:0
 dimensional awareness:5000
 dirty blow:45000
-disarm traps:11500
 disarm:0
+disarm traps:11500
 disc trick:0
 disembowel:2500
 disguise:9250
@@ -195,9 +201,9 @@ first aid:600
 fleeting auguries:5625
 flip kick:2600
 flow of life:8600
+flying:0
 flying tackle:0
 flying toss:0
-flying:0
 focus dark energies:100000
 focus death magic:0
 focus ki:25000
@@ -208,13 +214,16 @@ foraging:2000
 forcepush:0
 forge talisman:6000
 forgery:0
+frenzy:2000
 gem placement:0
 gestalt conjuration:10000000
 glance:600
+golden dome:100000
+golden spear:15000
 good omens:0
 grace of god:8000
 grapple:7600
-gravesmite :50000
+gravesmite:50000
 greater illusion control:0
 greater vulnerability:250200
 grim resolve:750000
@@ -255,18 +264,20 @@ inner strength:543200
 instrumentation:300000
 intentionality:10000000
 interrupting force:500000
+intimidating presence:2000
 invocation:12000
 juggling:24000
 jupiter lore:1000
 kamikaze:40000
 keen strikes:2500
 ki:10000
-kick placement:40000
 kick:500
+kick placement:40000
 killer instinct:0
 kiru:8000
 knowledge of omens:0
 kungfu:30000
+last stand:2000
 leadership:500
 leftwield:800
 legendary conjury:44000
@@ -312,6 +323,7 @@ meditate:50000
 memorize features:300
 mercury lore:400
 metachrosis:50000
+meteoric charge:10000
 modify bodypart:8000
 mounted attack:2700
 mounted combat:11800
@@ -329,6 +341,7 @@ negotiate:6000
 neptune lore:1600
 nerve mastery:400000
 nightsight:3500
+obliteration:10000
 offensive control:573200
 offensive efficiency:490000
 ogham rhetoric:1000
@@ -338,6 +351,7 @@ order from chaos:0
 ordered mind:50000
 overhead swing:900000
 overload:300000
+overpower:10000
 parry:14000
 particle collision:1000
 particle manipulation:10000
@@ -357,12 +371,13 @@ possessions:700
 power kick:2000
 power manipulation:4000
 pra evaleo:10000
-prayer to gods:1000
 prayer:400
+prayer to gods:1000
 prepare corpse:50000
 prepare enchantment:0
 prepare potion:2000
 prev enire:10000
+primal roar:5000
 primal scream:0
 profanities:250000
 protected blade:30000
@@ -380,11 +395,15 @@ quick-thrusts:1000
 rage:1500000
 randomize preference:900
 ranged tactics:30000
-reaping stance :850000
+reaping stance:850000
 recitation:1000
+reckless strike:2000
 rectitude:25000
+relentless:8000
+relentless advance:5000
 remove elements:2000
 rend:0
+rending strike:2000
 rescue:10000
 retort:250000
 righteousness:3000
@@ -396,6 +415,7 @@ running red:11700
 sacrifice of extended life:2000
 sang froid:1000000
 saturn lore:1200
+savage charge:7500
 scattershot:24000
 sense resistances:0
 sense stats:0
@@ -424,6 +444,7 @@ spacial manipulation:9000
 specify part:50000
 spellcraft:0
 spinning patterns:917000
+spirit guidance:6000
 spiritism:400000
 spiritual link:200000
 split corpse:30000
@@ -434,8 +455,8 @@ steal:79600
 stellar shadows:1500
 sting:0
 strangle:12600
-strike mighty blow:30000
 strike:2900
+strike mighty blow:30000
 stun:2000
 stunning blow:500000
 stunning force:10000
@@ -444,6 +465,7 @@ stupor stagger:0
 suicide:300
 summon mastery:0
 sun lore:200
+sundering star:10000
 sweep:4000
 switch weapon:400
 symmetry recognition:0
@@ -453,9 +475,10 @@ tameshivar:35000
 target:0
 taunt:900
 taxidermy:100
+the art of war:15000
 thieves kiss poison:200
-throw sand:20500
 throw:15000
+throw sand:20500
 thrust:700
 thrusting polearms:22000
 tinning:100
@@ -483,11 +506,18 @@ unfreeze:0
 unhallowed magic:2000
 unholy ceremony:400000
 unholy surgery:50000
+unyielding will:15000
 upper hand:45000
 uranus lore:1400
-wall of steel:25000
 vampiric touch:0
+venus lore:600
+vile totem:6000
+vocal training:30000
+volo:10000
+wall of steel:25000
 wandmaking:2000
+war paint:15000
+war shout:7000
 warcry:0
 water lore:2500
 weapon skill 1h ancient:300
@@ -506,26 +536,15 @@ weapon skill 2h staff:300
 weapon skill 2h sword:300
 weapon skill bow:500
 weaponsmithing:0
-venus lore:600
 whirling maces:49000
+whirlwind:0
 whirlwind attack:1400
 whirlwind slash:34000
-whirlwind:0
 wild blow:500
 wild strike:3750
 wilderness survival:2000
-vile totem:6000
 will of god:8000
 willpower:110000
-vocal training:30000
-volo:10000
 wondrous legerdemain:700000
 zapping:100
 zhinakoku:35000
-golden dome:100000
-golden spear:15000
-meteoric charge:10000
-obliteration:10000
-sundering star:10000
-the art of war:15000
-unyielding will:15000
